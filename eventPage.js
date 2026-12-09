@@ -1,21 +1,12 @@
-// Search Functionality
-document.addEventListener("DOMContentLoaded",() => {
-  // Search Functionality
-
-  const searchInput = document.querySelector("input");
+document.addEventListener("DOMContentLoaded", () => {
+  const searchInput = document.querySelector("#event-search");
   const eventCards = document.querySelectorAll(".event-card");
 
-  searchInput.addEventListener("keyup", function () {
-    const searchValue = this.value.toLowerCase();
+  searchInput.addEventListener("input", () => {
+    const searchValue = searchInput.value.trim().toLowerCase();
 
     eventCards.forEach((card) => {
-      const title = card.querySelector("h2").textContent.toLowerCase();
-
-      if (title.includes(searchValue)) {
-        card.style.display = "block";
-      } else {
-        card.style.display = "none";
-      }
+      card.hidden = !card.textContent.toLowerCase().includes(searchValue);
     });
   });
 
