@@ -35,7 +35,8 @@ border-bottom: 1px solid rgba(47, 212, 230, 0.15);
   position: relative;
   z-index: 10;
 }
-.logo { display: flex; align-items: center; gap: 10px; color: var(--cyan); font-size: 1.5rem; font-weight: 700; }
+.logo { display: flex; align-items: center; gap: 10px; color: #fff; font-size: 1.5rem; font-weight: 700; }
+.logo b { color: #19e3ff; }
 .logo-icon { width: 34px; height: 34px; }
 
 .nav-links { display: flex; gap: 28px; font-weight: 600; font-size: 0.95rem; }

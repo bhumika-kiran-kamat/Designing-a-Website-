@@ -40,10 +40,11 @@ a { text-decoration: none; color: inherit; }
   display: flex;
   align-items: center;
   gap: 10px;
-  color: var(--cyan);
+  color: #fff;
   font-size: 1.5rem;
   font-weight: 700;
 }
+.logo b { color: #19e3ff; }
 .logo-icon { width: 34px; height: 34px; }
 
 .nav-links {

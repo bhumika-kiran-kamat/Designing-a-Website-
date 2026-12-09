@@ -19,6 +19,8 @@ document.addEventListener("DOMContentLoaded",()=>{
       email: "ananya@example.com",
       phone: "+91 98765 43210",
       college: "R V Institute of Technology and Management",
+      teamName: "",
+      teamMembers: [],
       events: ["Line Following Bot", "AI Challenge"],
     };
   }
@@ -28,6 +30,11 @@ document.addEventListener("DOMContentLoaded",()=>{
   document.getElementById("sEmail").textContent = data.email;
   document.getElementById("sPhone").textContent = data.phone;
   document.getElementById("sCollege").textContent = data.college;
+  document.getElementById("sTeamName").textContent = data.teamName || "Not provided";
+  document.getElementById("sTeamMembers").textContent =
+    Array.isArray(data.teamMembers) && data.teamMembers.length
+      ? data.teamMembers.join(", ")
+      : "Not provided";
   document.getElementById("sEvents").textContent = data.events.join(", ");
   
   // ---------- Reference ID (stays the same on refresh) ----------

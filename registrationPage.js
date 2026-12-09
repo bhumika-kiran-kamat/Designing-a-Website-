@@ -1,7 +1,6 @@
 document.addEventListener("DOMContentLoaded",()=>{
 
   const form = document.getElementById("regForm");
-  const summary = document.getElementById("summary");
   const dropdown = document.getElementById("dropdown");
   const dropdownText = document.getElementById("dropdownText");
   const eventGrid = document.getElementById("eventGrid");
@@ -111,36 +110,19 @@ document.addEventListener("DOMContentLoaded",()=>{
     }
   
     if (!valid) return;
-  
-    // fill the confirmation summary
-    document.getElementById("sName").textContent = name.value.trim();
-    document.getElementById("sEmail").textContent = email.value.trim();
-    document.getElementById("sPhone").textContent = phone.value.trim();
-    document.getElementById("sCollege").textContent = college.value.trim();
-    document.getElementById("sEvents").textContent = [...eventBoxes]
-      .filter((b) => b.checked)
-       .map((b) => b.value)
-      .join(", ");
-  
-    form.hidden = true;
-    summary.hidden = false;
-    setStep(3);
-  });
-  
-  // ---------- Edit / Confirm ----------
-  document.getElementById("editBtn").addEventListener("click", () => {
-    summary.hidden = true;
-    form.hidden = false;
-    setStep(1);
-  });
-  
-  document.getElementById("confirmBtn").addEventListener("click", () => {
+
     const registration = {
-      name: document.getElementById("sName").textContent,
-      email: document.getElementById("sEmail").textContent,
-      phone: document.getElementById("sPhone").textContent,
-      college: document.getElementById("sCollege").textContent,
-      events: document.getElementById("sEvents").textContent.split(", "),
+      name: name.value.trim(),
+      email: email.value.trim(),
+      phone: phone.value.trim(),
+      college: college.value.trim(),
+      teamName: document.getElementById("teamName").value.trim(),
+      teamMembers: [1, 2, 3, 4]
+        .map((number) => document.getElementById(`teamMember${number}`).value.trim())
+        .filter(Boolean),
+      events: [...eventBoxes]
+        .filter((box) => box.checked)
+        .map((box) => box.value),
     };
 
     localStorage.setItem("robofiestaReg", JSON.stringify(registration));
