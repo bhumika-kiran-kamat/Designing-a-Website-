@@ -1,13 +1,146 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Robofiesta</title>
-    <link rel="stylesheet" href="input.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RoboFiesta 2027 | A National Level Robotics Festival</title>
+  <meta name="description" content="RoboFiesta 2027: build, innovate, compete. 15-16 March 2027, Cambridge Institute of Technology, Bengaluru.">
+  <meta name="theme-color" content="#070b1f">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Orbitron:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="s.css">
+  <!-- <script>document.documentElement.classList.add('js');</script> -->
+   <link rel="stylesheet" href="homePage.css">
 </head>
 <body>
-    
-    <script src="homepage.js"></script>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="logo" href="index.html" aria-label="RoboFiesta home">
+        <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true">
+          <rect x="5" y="7" width="22" height="18" rx="6" fill="none" stroke="#19e3ff" stroke-width="2"/>
+          <circle cx="16" cy="16" r="4" fill="#19e3ff"/>
+          <path d="M16 7V3M11 3h10" stroke="#a78bfa" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span>Robo<b>Fiesta</b></span>
+      </a>
+
+      <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="menu" class="menu" aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="schedule.html">Schedule</a></li>
+          <li><a href="faq.html#sponsors">Sponsors</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="faq.html#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-line" href="register.html">Register Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <h1><span class="h1-a">ROBOFIESTA</span><span class="h1-b">2027</span></h1>
+          <p class="eyebrow"><span>Build</span><span>Innovate</span><span>Compete</span></p>
+          <p class="sub">A National Level Robotics Festival</p>
+
+          <ul class="facts">
+            <li>
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+              <span>15 - 16 March 2027</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              <span>R V Institute of Technology and Management<br>Bengaluru</span>
+            </li>
+          </ul>
+
+          <p class="slogan">Human ideas.<br><span>Smarter tomorrows.</span></p>
+
+          <div class="cta">
+            <a class="btn btn-fill" href="register.html">Register Now</a>
+            <a class="btn btn-line" href="events.html">Explore Events</a>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <svg id="robot" viewBox="0 0 400 460" role="presentation" focusable="false">
+            <path d="M40 460C40 392 110 360 200 360s160 32 160 100z" fill="#101a3a" stroke="#2b3b78" stroke-width="2"/>
+            <path d="M120 460c0-40 36-62 80-62s80 22 80 62" fill="none" stroke="#7c4dff" stroke-width="2"/>
+            <circle cx="200" cy="420" r="9" fill="#19e3ff" class="pulse"/>
+            <rect x="165" y="305" width="70" height="66" rx="10" fill="#0c1330" 
+            stroke="#2b3b78" stroke-width="2"/>
+            <path d="M110 190C110 100 150 50 200 50s90 50 90 140c0 70-35 130-90 130s-90-60-90-130z" fill="#141f4a" stroke="#6d5bff" stroke-width="3"/>
+            <path d="M170 82v40M200 66v56M230 82v40" stroke="#2b3b78" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="108" cy="200" r="17" fill="#0c1330" stroke="#19e3ff" stroke-width="2"/>
+            <circle cx="292" cy="200" r="17" fill="#0c1330" stroke="#19e3ff" stroke-width="2"/>
+            <path d="M135 168Q200 138 265 168L260 216Q200 242 140 216z" fill="#050818" stroke="#19e3ff" stroke-width="2"/>
+            <circle cx="200" cy="190" r="24" fill="#0a1028" stroke="#2b3b78" stroke-width="2"/>
+            <g id="pupil">
+              <circle cx="200" cy="190" r="16" fill="#19e3ff" class="pulse"/>
+              <circle cx="200" cy="190" r="6" fill="#050818"/>
+              <circle cx="205" cy="185" r="2.5" fill="#e8f4ff"/>
+            </g>
+            <path d="M150 262Q200 282 250 262" fill="none" stroke="#2b3b78" stroke-width="3" stroke-linecap="round"/>
+            <path d="M60 330l40 20M340 330l-40 20" stroke="#7c4dff" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <div class="launch" role="timer" aria-label="Time until RoboFiesta opens on 15 March 2027" id="countdown" data-target="2027-03-15T09:00:00+05:30">
+          <p class="launch-title">System launch in</p>
+          <div class="tiles">
+            <div class="tile"><b id="c-d">--</b><span>Days</span></div>
+            <div class="tile"><b id="c-h">--</b><span>Hours</span></div>
+            <div class="tile"><b id="c-m">--</b><span>Minutes</span></div>
+            <div class="tile"><b id="c-s">--</b><span>Seconds</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap features" id="features" aria-label="Highlights">
+      <ul class="cards">
+        <li>
+          <svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true"><path d="M12 2l2.5 6.5L21 11l-6.5 2.5L12 20l-2.5-6.5L3 11l6.5-2.5z"/></svg>
+          <span>Exciting Events</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true"><circle cx="12" cy="12" r="9"/><text x="12" y="16.5" text-anchor="middle" font-size="12" fill="currentColor" stroke="none" font-family="Orbitron, sans-serif">&#8377;</text></svg>
+          <span>Cash Prizes</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8" stroke-dasharray="3 2.2"/></svg>
+          <span>Workshops</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8 7l3 9M16 7l-3 9M8.5 6h7"/></svg>
+          <span>Networking</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="wrap closing">
+<section class="wrap closing">
+      <p class="quote">More than a fest.<br>A community of builders.</p>
+      <a class="scroll" href="#main" aria-label="Back to top"><span>Scroll</span><i aria-hidden="true">&#8593;</i></a>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>&copy; 2027 RoboFiesta. Ideas. People. Robots. A brighter tomorrow.</p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
