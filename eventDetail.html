@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Event Details | RoboFiesta 2027</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="eventDetail.js" defer></script>
+</head>
+
+<body class="bg-[#020b18] text-white min-h-screen font-sans">
+
+  <!-- Navbar -->
+  <nav class="flex items-center justify-between px-6 md:px-12 py-5
+              bg-[#020a16] border-b border-cyan-900 sticky top-0 z-50">
+
+    <a href="index.html"
+       class="text-cyan-400 text-xl font-bold">
+      ◈ RoboFiesta
+    </a>
+
+    <div class="hidden md:flex gap-7 text-sm text-gray-300">
+      <a href="index.html" class="hover:text-cyan-400">Home</a>
+      <a href="eventPage.html" class="hover:text-cyan-400">Events</a>
+      <a href="schedulePage.html" class="hover:text-cyan-400">Schedule</a>
+      
+      <a href="faq.html" class="hover:text-cyan-400">FAQ</a>
+      <a href="contactPage.html" class="hover:text-cyan-400">Contact</a>
+      <a href="registrationPage.html" class="hover:text-cyan-400">Register</a>
+    </div>
+
+    <a href="registrationPage.html"
+       class="border border-cyan-400 text-cyan-300 px-4 py-2
+              rounded-lg text-sm hover:bg-cyan-400 hover:text-black transition">
+      Register Now
+    </a>
+
+  </nav>
+
+
+  <!-- Main Container -->
+  <main class="max-w-6xl mx-auto px-5 md:px-8 py-10">
+
+    <!-- Back Button -->
+    <a href="eventPage.html"
+       class="text-gray-400 hover:text-cyan-400 text-sm transition">
+      ← Back to Events
+    </a>
+
+
+    <!-- Event Heading -->
+    <section class="mt-8 mb-8">
+
+      <span id="eventType"
+            class="inline-block bg-cyan-400/10 border border-cyan-400/40
+                   text-cyan-300 text-xs px-4 py-2 rounded-full">
+        Technical Event
+      </span>
+
+      <h1 id="eventName"
+          class="text-3xl md:text-5xl font-bold mt-5 tracking-wide">
+        Event Name
+      </h1>
+
+      <p id="tagline"
+         class="text-gray-400 mt-3 text-sm md:text-base">
+        Event tagline goes here.
+      </p>
+
+    </section>
+
+
+    <!-- Event Layout -->
+    <section class="grid grid-cols-1 lg:grid-cols-3 gap-7">
+
+      <!-- Left Section -->
+      <div class="lg:col-span-2 space-y-7">
+
+        <!-- Event Image -->
+        <div class="rounded-xl overflow-hidden border border-cyan-800
+                    bg-[#071727] shadow-lg shadow-cyan-950/30">
+
+          <img id="eventImage"
+               src=""
+               alt="Event Image"
+               class="w-full h-64 md:h-[400px] object-cover">
+
+        </div>
+
+
+        <!-- About Event -->
+        <div class="bg-[#061727] border border-cyan-900
+                    rounded-xl p-6">
+
+          <h2 class="text-xl font-bold text-cyan-400 mb-4">
+            About the Event
+          </h2>
+
+          <p id="description"
+             class="text-gray-300 text-sm leading-7">
+            Event description will appear here.
+          </p>
+
+        </div>
+
+
+        <!-- Rules -->
+        <div class="bg-[#061727] border border-cyan-900
+                    rounded-xl p-6">
+
+          <h2 class="text-xl font-bold text-cyan-400 mb-5">
+            Rules & Guidelines
+          </h2>
+
+          <ol id="rules"
+              class="list-decimal pl-5 space-y-3
+                     text-gray-300 text-sm leading-6">
+          </ol>
+
+        </div>
+
+      </div>
+
+
+      <!-- Right Section -->
+      <aside class="space-y-5">
+
+        <!-- Prize -->
+        <div class="bg-[#061727] border border-cyan-900
+                    rounded-xl p-5 flex items-center gap-4
+                    hover:border-cyan-400 transition">
+
+          <span class="text-3xl">🏆</span>
+
+          <div>
+            <p class="text-gray-400 text-xs">Prize Pool</p>
+            <h3 id="prize" class="text-xl font-bold text-cyan-300">
+              ₹10,000
+            </h3>
+          </div>
+
+        </div>
+
+
+        <!-- Team Size -->
+        <div class="bg-[#061727] border border-cyan-900
+                    rounded-xl p-5 flex items-center gap-4
+                    hover:border-cyan-400 transition">
+
+          <span class="text-3xl">👥</span>
+
+          <div>
+            <p class="text-gray-400 text-xs">Team Size</p>
+            <h3 id="teamSize" class="font-semibold mt-1">
+              2 - 4 Members
+            </h3>
+          </div>
+
+        </div>
+
+
+        <!-- Venue -->
+        <div class="bg-[#061727] border border-cyan-900
+                    rounded-xl p-5 flex items-center gap-4
+                    hover:border-cyan-400 transition">
+
+          <span class="text-3xl">📍</span>
+
+          <div>
+            <p class="text-gray-400 text-xs">Venue</p>
+            <h3 id="venue" class="font-semibold mt-1">
+              Robotics Arena
+            </h3>
+          </div>
+
+        </div>
+
+
+        <!-- Date and Time -->
+        <div class="bg-[#061727] border border-cyan-900
+                    rounded-xl p-5 flex items-center gap-4
+                    hover:border-cyan-400 transition">
+
+          <span class="text-3xl">📅</span>
+
+          <div>
+            <p class="text-gray-400 text-xs">Date & Time</p>
+            <h3 id="dateTime" class="font-semibold mt-1 text-sm">
+              15 March 2027 | 10:00 AM
+            </h3>
+          </div>
+
+        </div>
+
+
+        <!-- Prize Distribution -->
+        <div class="bg-[#061727] border border-cyan-900
+                    rounded-xl p-6">
+
+          <h2 class="text-lg font-bold text-cyan-400 mb-5">
+            Prize Distribution
+          </h2>
+
+          <div class="space-y-4 text-sm">
+
+            <div class="flex justify-between border-b border-gray-700 pb-3">
+              <span>🥇 First Prize</span>
+              <b id="firstPrize" class="text-cyan-300"></b>
+            </div>
+
+            <div class="flex justify-between border-b border-gray-700 pb-3">
+              <span>🥈 Second Prize</span>
+              <b id="secondPrize" class="text-cyan-300"></b>
+            </div>
+
+            <div class="flex justify-between">
+              <span>🥉 Third Prize</span>
+              <b id="thirdPrize" class="text-cyan-300"></b>
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- Registration -->
+        <a href="registrationPage.html"
+           id="registerBtn"
+           class="block text-center bg-cyan-400 text-black
+                  font-bold py-4 rounded-lg
+                  hover:bg-cyan-300 hover:shadow-lg
+                  hover:shadow-cyan-500/30 transition">
+
+          Register for this Event →
+
+        </a>
+
+      </aside>
+
+    </section>
+
+
+    <!-- Bottom Banner -->
+    <section class="mt-16 text-center border-t border-cyan-900 pt-10">
+
+      <h2 class="text-xl md:text-2xl font-bold text-cyan-400 tracking-widest">
+        READY TO TAKE ON THE CHALLENGE?
+      </h2>
+
+      <p class="text-gray-400 mt-4 text-sm">
+        Build. Innovate. Compete. Be a part of RoboFiesta 2027.
+      </p>
+
+    </section>
+
+  </main>
+
+
+  <!-- Footer -->
+  <footer class="bg-[#020814] border-t border-cyan-900
+                 text-center py-6 mt-10">
+
+    <p class="text-gray-400 text-sm">
+      © 2027 RoboFiesta | RVITM Bengaluru
+    </p>
+
+    <p class="text-cyan-400 text-xs mt-2">
+      Innovate Today. Engineer Tomorrow.
+    </p>
+
+  </footer>
+
+</body>
+</html>

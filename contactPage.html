@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RoboFiesta | Contact</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="contactPage.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <svg viewBox="0 0 40 40" class="logo-icon" aria-hidden="true">
+        <path d="M20 3 35 11v18L20 37 5 29V11z" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="20" cy="18" r="6" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M14 28h12M20 24v4" stroke="currentColor" stroke-width="2"/>
+      </svg>
+      <span>RoboFiesta</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">&#9776;</button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="eventPage.html">Events</a>
+      <a href="schedulePage.html">Schedule</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contactPage.html" class="active">Contact</a>
+      <a href="registrationPage.html">Register</a>
+    </nav>
+  </header>
+
+  <!-- MAIN -->
+  <main class="contact">
+    <h1>Contact <span>Us</span></h1>
+    <p class="subtitle">Let's build something amazing together</p>
+
+    <div class="grid">
+
+      <!-- INFO CARD -->
+      <section class="panel info">
+        <div class="row">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 22s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12z" fill="none" stroke="currentColor" stroke-width="2"/>
+            <circle cx="12" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/>
+          </svg>
+          <div>
+            <h3>Address</h3>
+            <p>R V  Institute of Technology and Management<br />Bengaluru, Karnataka, India - 560036</p>
+          </div>
+        </div>
+
+        <div class="row">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2"/>
+            <path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2"/>
+          </svg>
+          <div>
+            <h3>Email</h3>
+            <p><a href="mailto:robofiesta@cit.edu.in">robofiesta@cit.edu.in</a></p>
+          </div>
+        </div>
+
+        <div class="row">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+          </svg>
+          <div>
+            <h3>Phone</h3>
+            <p><a href="tel:+919876543210">+91 98765 43210</a><br /><a href="tel:+919123456789">+91 91234 56789</a></p>
+          </div>
+        </div>
+
+        <div class="follow">
+          <h3>Follow Us</h3>
+          <div class="socials">
+            <!-- Instagram-style -->
+            <a href="#" aria-label="Instagram" class="s-insta">
+              <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>
+            </a>
+            <!-- LinkedIn-style -->
+            <a href="#" aria-label="LinkedIn" class="s-in">
+              <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3" fill="currentColor"/><path d="M8 10v6M8 7.5v.1M11.5 16v-6M11.5 12.5c0-1.5 1-2.5 2.3-2.5s2.2 1 2.2 2.5V16" fill="none" stroke="#0a1426" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </a>
+            <!-- YouTube-style -->
+            <a href="#" aria-label="YouTube" class="s-yt">
+              <svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor"/><path d="M10 9l5 3-5 3z" fill="#0a1426"/></svg>
+            </a>
+            <!-- X-style -->
+            <a href="#" aria-label="X" class="s-x">
+              <svg viewBox="0 0 24 24"><path d="M5 4l14 16M19 4L5 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- FORM CARD -->
+      <section class="panel form-card">
+        <form id="contactForm" novalidate>
+          <div class="field">
+            <input type="text" id="name" placeholder="Your Name" />
+            <small class="error"></small>
+          </div>
+          <div class="field">
+            <input type="email" id="email" placeholder="Your Email" />
+            <small class="error"></small>
+          </div>
+          <div class="field">
+            <input type="text" id="subject" placeholder="Subject" />
+            <small class="error"></small>
+          </div>
+          <div class="field">
+            <textarea id="message" rows="5" placeholder="Your Message"></textarea>
+            <small class="error"></small>
+          </div>
+
+          <button type="submit" class="btn-send">Send Message</button>
+          <p class="success" id="success" hidden>Message sent! We'll get back to you soon.</p>
+        </form>
+      </section>
+    </div>
+
+    <!-- FOOTER ROW -->
+    <div class="footer-row">
+      <p class="tagline">Ideas<br />People<br />Robots<br /><small>A brighter tomorrow</small></p>
+
+      <svg class="hand" viewBox="0 0 320 140" aria-hidden="true">
+        <g fill="none" stroke="#2fd4e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M0 130 Q60 110 120 95 L200 70"/>
+          <path d="M0 110 Q60 95 120 80 L195 58"/>
+          <circle cx="205" cy="62" r="14"/>
+          <path d="M215 55 L290 25 M218 62 L300 40 M220 70 L305 58 M216 76 L298 76"/>
+          <circle cx="290" cy="25" r="4" fill="#b97bff"/>
+          <circle cx="300" cy="40" r="4" fill="#b97bff"/>
+          <circle cx="305" cy="58" r="4" fill="#b97bff"/>
+        </g>
+      </svg>
+    </div>
+  </main>
+
+  <script src="contactPage.js"></script>
+</body>
+</html>

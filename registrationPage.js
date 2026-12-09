@@ -32,7 +32,7 @@ document.addEventListener("DOMContentLoaded",()=>{
   function updateDropdownText() {
     const count = [...eventBoxes].filter((b) => b.checked).length;
     dropdownText.textContent =
-      count === 0 ? "Choose one or more events" : ${count} event${count > 1 ? "s" : ""} selected;
+      count === 0 ? "Choose one or more events" : `${count} event${count > 1 ? "s" : ""} selected`;
   }
   
   eventBoxes.forEach((box) => {
@@ -135,13 +135,15 @@ document.addEventListener("DOMContentLoaded",()=>{
   });
   
   document.getElementById("confirmBtn").addEventListener("click", () => {
-    summary.innerHTML = `
-      <h2>Registration Successful!</h2>
-      <p style="color:#9fb0c8;font-size:1.1rem;">
-        Welcome to the RoboFiesta crew. See you on 15 March 2027!
-      </p>
-    `;
-    steps.forEach((s) => s.classList.add("done"));
-    steps.forEach((s) => s.classList.remove("active"));
+    const registration = {
+      name: document.getElementById("sName").textContent,
+      email: document.getElementById("sEmail").textContent,
+      phone: document.getElementById("sPhone").textContent,
+      college: document.getElementById("sCollege").textContent,
+      events: document.getElementById("sEvents").textContent.split(", "),
+    };
+
+    localStorage.setItem("robofiestaReg", JSON.stringify(registration));
+    window.location.href = "confirmationPage.html";
   });
 })

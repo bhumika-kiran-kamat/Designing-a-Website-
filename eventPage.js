@@ -18,9 +18,7 @@ document.addEventListener("DOMContentLoaded", () => {
     button.addEventListener("click", () => {
       const eventName = button.dataset.event;
 
-      localStorage.setItem("selectedEvent", eventName);
-
-      window.location.href = "event-details.html";
+      window.location.href = `eventDetail.html?event=${encodeURIComponent(eventName)}`;
     });
   });
 })

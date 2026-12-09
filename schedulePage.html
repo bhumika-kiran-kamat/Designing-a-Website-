@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RoboFiesta | Event Schedule</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="schedudlePagestyle.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <svg viewBox="0 0 40 40" class="logo-icon" aria-hidden="true">
+        <path d="M20 3 35 11v18L20 37 5 29V11z" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="20" cy="18" r="6" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M14 28h12M20 24v4" stroke="currentColor" stroke-width="2"/>
+      </svg>
+      <span>RoboFiesta</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">&#9776;</button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="eventPage.html">Events</a>
+      <a href="schedulePage.html" class="active">Schedule</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contactPage.html">Contact</a>
+      <a href="registrationPage.html">Register</a>
+    </nav>
+
+    <a href="registrationPage.html" class="btn-register">Register Now</a>
+  </header>
+
+  <!-- MAIN -->
+  <main class="schedule">
+    <h1>Event Schedule</h1>
+    <p class="subtitle">Plan Your Missions</p>
+
+    <!-- DAY TABS -->
+    <div class="day-tabs" id="dayTabs">
+      <button class="day-tab active" data-day="day1">
+        <strong>Day 1</strong>
+        <span>15 March 2027</span>
+      </button>
+      <button class="day-tab" data-day="day2">
+        <strong>Day 2</strong>
+        <span>16 March 2027</span>
+      </button>
+    </div>
+
+    <div class="content">
+      <!-- TIMELINE -->
+      <ul class="timeline" id="timeline"></ul>
+
+      <!-- TAGLINE + ROBOT ARM -->
+      <aside class="side">
+        <p class="tagline">Same<br />Campus<br />New<br />Possibilities</p>
+
+        <svg class="robot-arm" viewBox="0 0 300 300" aria-hidden="true">
+          <g fill="none" stroke="#2fd4e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="70" cy="260" r="26"/>
+            <circle cx="70" cy="260" r="10"/>
+            <path d="M70 234 L110 140"/>
+            <path d="M82 238 L122 146"/>
+            <circle cx="116" cy="143" r="16"/>
+            <path d="M116 127 L190 60"/>
+            <path d="M126 134 L200 70"/>
+            <circle cx="205" cy="55" r="22" stroke="#b97bff"/>
+            <circle cx="205" cy="55" r="9" fill="#2fd4e6" fill-opacity=".3"/>
+            <path d="M222 70 L250 110 M230 62 L268 92"/>
+            <path d="M250 110 L240 135 M268 92 L282 118"/>
+          </g>
+        </svg>
+      </aside>
+    </div>
+  </main>
+  <script src="scheduljava.js"></script>
+</body>
+</html>
